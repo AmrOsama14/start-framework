@@ -1,0 +1,56 @@
+/* You can add global styles to this file, and also import other style files */
+:root {
+    --main-clr: #2C3E50;
+    --sec-clr:#1ABC9C;
+}
+
+.bg-main {
+    background-color: var(--main-clr);
+}
+
+.text-main {
+    color: var(--main-clr);
+}
+
+.bg-sec {
+    background-color: var(--sec-clr);
+}
+
+.text-sec {
+    color: var(--sec-clr);
+}
+
+.btn-main {
+    background-color: var(--sec-clr);
+    padding: 8px 13px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    outline: unset;
+
+}
+
+.active {
+    background-color: var(--sec-clr);
+    padding: 8px 27px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    outline: unset;
+
+}
+
+a,
+a:active {
+    color: #fff !important;
+    text-decoration: none;
+
+}
+
+.pt-105 {
+    padding-top: 95px;
+}
+
+.vh-90 {
+    height: 90vh;
+}

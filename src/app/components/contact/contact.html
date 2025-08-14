@@ -1,0 +1,72 @@
+<section class="vh-90 d-flex flex-column align-items-center">
+  <div class="pt-4">
+    <app-star
+      [starTitle]="contactTitle"
+      [customColor]="contactColor"
+    ></app-star>
+  </div>
+
+  <form class="w-50 mx-auto mt-5">
+    <label
+      for="userName"
+      class="text-sec mb-2 ms-2 top-0 position-relative"
+      [class.top-40]="!userName.length"
+      >userName :</label
+    >
+    <input
+      type="text"
+      name="userName"
+      id="userName"
+      placeholder="userName"
+      [(ngModel)]="userName"
+      class="form-control py-3 border-top-0 border-start-0 border-end-0 shadow-none position-relative"
+    />
+
+    <label
+      for="userAge"
+      class="text-sec mb-2 ms-2 top-0 position-relative"
+      [class.top-40]="!userAge"
+      >userAge :</label
+    >
+    <input
+      type="text"
+      name="userAge"
+      id="userAge"
+      placeholder="userAge"
+      [(ngModel)]="userAge"
+      class="form-control py-3 border-top-0 border-start-0 border-end-0 shadow-none position-relative"
+    />
+
+    <label
+      for="userEmail"
+      class="text-sec mb-2 ms-2 top-0 position-relative"
+      [class.top-40]="!userEmail.length"
+      >userEmail :</label
+    >
+    <input
+      type="text"
+      name="userEmail"
+      id="userEmail"
+      placeholder="userEmail"
+      [(ngModel)]="userEmail"
+      class="form-control py-3 border-top-0 border-start-0 border-end-0 shadow-none position-relative"
+    />
+
+    <label
+      for="userPassword"
+      class="text-sec mb-2 ms-2 top-0 position-relative"
+      [class.top-40]="!userPassword.length"
+      >userPassword :</label
+    >
+    <input
+      type="text"
+      name="userPassword"
+      id="userPassword"
+      placeholder="userPassword"
+      [(ngModel)]="userPassword"
+      class="form-control py-3 border-top-0 border-start-0 border-end-0 shadow-none position-relative"
+    />
+
+    <button class="btn-main mt-4">Send Message</button>
+  </form>
+</section>

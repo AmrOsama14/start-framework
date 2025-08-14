@@ -1,0 +1,11 @@
+input:focus {
+    border-color: #dee2e6;
+}
+
+.top-40 {
+    top: 40px !important;
+}
+
+label {
+    transition: top 0.5s;
+}

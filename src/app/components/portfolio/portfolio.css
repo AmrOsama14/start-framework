@@ -1,0 +1,13 @@
+figcaption {
+    opacity: 0;
+    cursor: pointer;
+    transition: opacity 0.5s;
+}
+
+figure:hover figcaption {
+    opacity: 0.9;
+} 
+
+.modal {
+    z-index: 100;
+}

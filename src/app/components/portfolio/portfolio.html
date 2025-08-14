@@ -1,0 +1,24 @@
+<section class="d-flex flex-column justify-content-center align-items-center">
+      <div class="pt-4">
+        <app-star [starTitle]="portfolioTitle" [customColor]="portfolioColor"></app-star>
+      </div>
+      <div class="container">
+        <div class="row g-5">
+            @for (imgSrc of PortfolioImages; track $index) {
+                <div class="col-lg-4 col-md-6">
+                <figure class="position-relative overflow-hidden">
+                    <img [src]="imgSrc" alt="portfolio img" class="w-100 rounded-3">
+
+                    <figcaption (click)="flag = false; modalImg = imgSrc" class="position-absolute top-0 start-0 bg-sec rounded-3 w-100 h-100 d-flex justify-content-center align-items-center">
+                        <i class="fa-solid fa-plus text-white fa-6x"></i>
+                    </figcaption>
+                </figure>
+            </div>      
+            } 
+        </div>
+      </div>
+
+      <div (click)="closeModal($event.target , img)" [class.d-none]="flag" class="modal position-fixed top-0 start-0 h-100 w-100 d-flex justify-content-center align-items-center bg-primary bg-opacity-25">
+        <img #img [src]="modalImg" alt="portfolio image" width="600">
+      </div>
+</section>
